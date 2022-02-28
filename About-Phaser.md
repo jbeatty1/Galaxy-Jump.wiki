@@ -23,7 +23,7 @@ The Scene has three main methods that it calls to run the game:
 * `preload`: This will "preload" assets by reading different files. These can include images, audio, and .json files. You specify the assets to load in the method body.
 * `create`: This method specifies everything the Scene needs to do before starting the game loop in earnest. This usually involves "creating" GameObjects, groups, colliders, and other objects that make up the game.
 * `update`: This method runs about once every millisecond. This is where you specify everything that "updates" with time. This includes motion, logic checks, timers, and anything else that should be constantly updated. Many things get updated automatically without having to be specified here, such as an object's position if it has a set velocity or acceleration.
-Whenever you're working inside a Scene, you can refer to it and access its inherited functions and variables with the `this` reference. The Scene can do many things automatically for you.
+Whenever you're working inside a Scene, you can refer to it and access its inherited functions and variables with the `this` reference. The Scene can do many things automatically for you. If you declare it as `update(time, delta)`, you can use the time variable to update things like counters based on the time passed in milliseconds.
 
 # Important Classes
 
