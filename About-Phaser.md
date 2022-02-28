@@ -43,17 +43,17 @@ This is an object that is rendered with a particular spritesheet. If 'this' refe
 
 You can specify different animations in the `create` method for your sprite to use. Setting the repeat to -1 will make the animatiion loop infinitely.
 
-   `this.anims.create({`
+        this.anims.create({
 
-            `key: 'left',`
+            key: 'left',
 
-            `frames: this.anims.generateFrameNumbers('dude', { start: 0, end: 3 }),`
+            frames: this.anims.generateFrameNumbers('dude', { start: 0, end: 3 }),
 
-            `frameRate: 10,`
+            frameRate: 10,
 
-            `repeat: -1`
+            repeat: -1
 
-        `});`
+        });
 
 Code from: http://phaser.io/tutorials/making-your-first-phaser-3-game/part7
 ## Groups
@@ -100,16 +100,25 @@ I found it easiest to operate on tiles by their properties, which can be set in 
 
 This last example is more advanced. It uses the `forEachTile` function to iterate over every tile in the blocks layer and operate on each tile using a lambda function. The properties are indicated with the reference this.properties, and the other instance variables affect the tile's collision. Learn more about Tiles at https://newdocs.phaser.io/docs/3.54.0/Phaser.Tilemaps.Tile.
 
-   `blocks.forEachTile((tile) => {`
-            `if (tile.properties.semisolid) {`
-                `tile.collideUp = true;`
-                `tile.collideLeft = false;`
-                `tile.collideRight = false;`
-                `tile.collideDown = false;`
-                `tile.faceLeft = false;`
-                `tile.faceRight = false;`
-            `}`
-        `})`
+        blocks.forEachTile((tile) => {
+
+            if (tile.properties.semisolid) {
+
+                tile.collideUp = true;
+
+                tile.collideLeft = false;
+
+                tile.collideRight = false;
+
+                tile.collideDown = false;
+
+                tile.faceLeft = false;
+
+                tile.faceRight = false;
+
+            }
+
+        })
 
 There are many other fine points about the engine that I'd like to tell you about, but this should suffice as an introduction. Please look at the comments I wrote in the source code for more in-context information about Phaser.
 
